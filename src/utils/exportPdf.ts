@@ -58,11 +58,12 @@ async function fetchImageDataUrl(url: string): Promise<string | null> {
 async function loadPdfAssets(): Promise<FontCache> {
   if (cachedAssets) return cachedAssets;
 
+  const baseUrl = import.meta.env.BASE_URL;
   const [serifNormal, serifBold, sansNormal, sansBold, snowglobeDataUrl] = await Promise.all([
-    fetchBase64('/fonts/DejaVuSerif.ttf'),
-    fetchBase64('/fonts/DejaVuSerif-Bold.ttf'),
-    fetchBase64('/fonts/DejaVuSans.ttf'),
-    fetchBase64('/fonts/DejaVuSans-Bold.ttf'),
+    fetchBase64(`${baseUrl}fonts/DejaVuSerif.ttf`),
+    fetchBase64(`${baseUrl}fonts/DejaVuSerif-Bold.ttf`),
+    fetchBase64(`${baseUrl}fonts/DejaVuSans.ttf`),
+    fetchBase64(`${baseUrl}fonts/DejaVuSans-Bold.ttf`),
     fetchImageDataUrl(HERO_SNOWGLOBE_IMAGE),
   ]);
 

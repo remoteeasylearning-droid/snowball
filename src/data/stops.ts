@@ -1,6 +1,11 @@
+import heroSnowglobeImg from '../assets/images/hero_snowglobe_1797497420067.jpg';
+import stopCharacterImg from '../assets/images/stop_character_1797497420271.jpg';
+import stopHomeImg from '../assets/images/stop_home_1797497421957.jpg';
+import stopShakeImg from '../assets/images/stop_shake_1797497420522.jpg';
+import stopVacationImg from '../assets/images/stop_vacation_1797497423029.jpg';
 import {CoverTheme, StopDefinition} from '../types/story';
 
-export const HERO_SNOWGLOBE_IMAGE = '/src/assets/images/hero_snowglobe_1797497420067.jpg';
+export const HERO_SNOWGLOBE_IMAGE = heroSnowglobeImg;
 
 export const DEFAULT_STORY_TITLE = 'Мій маленький світ усередині снігової кулі';
 export const DEFAULT_AUTHOR_NAME = 'Юний автор';
@@ -26,7 +31,7 @@ export const STOPS: StopDefinition[] = [
       'доброзичливий',
       'сріблястий',
     ],
-    illustration: '/src/assets/images/stop_character_1797497420271.jpg',
+    illustration: stopCharacterImg,
     illustrationAlt: 'Маленький казковий мешканець снігової кулі з ліхтариком',
     encouragement: 'Чудовий початок твоєї історії!',
   },
@@ -50,7 +55,7 @@ export const STOPS: StopDefinition[] = [
       'казковий',
       'кришталевий',
     ],
-    illustration: '/src/assets/images/stop_home_1797497421957.jpg',
+    illustration: stopHomeImg,
     illustrationAlt: 'Засніжений будиночок, ялинки, місток і ліхтарик',
     encouragement: 'Ти створюєш цілий світ!',
   },
@@ -74,7 +79,7 @@ export const STOPS: StopDefinition[] = [
       'здійнялася',
       'засяяло',
     ],
-    illustration: '/src/assets/images/stop_shake_1797497420522.jpg',
+    illustration: stopShakeImg,
     illustrationAlt: 'Снігова куля, у якій кружляють сніжинки',
     encouragement: 'Яка цікава вигадка!',
   },
@@ -98,7 +103,7 @@ export const STOPS: StopDefinition[] = [
       'дивовижний',
       'вирушили',
     ],
-    illustration: '/src/assets/images/stop_vacation_1797497423029.jpg',
+    illustration: stopVacationImg,
     illustrationAlt: 'Маленька валіза, капелюх і чарівна снігова куля',
     encouragement: 'Ти справжній автор!',
   },
