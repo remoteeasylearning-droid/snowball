@@ -15,6 +15,25 @@
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
+    <script data-gh-pages-redirect>
+      (function () {
+        if (!window.location.hostname.endsWith('.github.io')) return;
+        var p = window.location.pathname;
+        var base = p.endsWith('/')
+          ? p
+          : p.endsWith('.html')
+            ? p.replace(/[^/]+$/, '')
+            : p + '/';
+        var docsUrl = base + 'docs/';
+        fetch(docsUrl + 'index.html', {method: 'HEAD'})
+          .then(function (res) {
+            if (res.ok) {
+              window.location.replace(docsUrl);
+            }
+          })
+          .catch(function () {});
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
